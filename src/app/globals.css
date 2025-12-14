@@ -1,0 +1,39 @@
+@import url("https://fonts.googleapis.com/css2?family=Great+Vibes&family=Inter:wght@300;400;500;600;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html,
+body {
+  @apply min-h-full bg-rose-50 text-gray-900 antialiased;
+}
+
+body {
+  background-image: radial-gradient(
+      circle at 0% 0%,
+      rgba(255, 194, 218, 0.35),
+      transparent 45%
+    ),
+    radial-gradient(circle at 100% 0%, rgba(181, 129, 255, 0.35), transparent 40%);
+}
+
+::selection {
+  @apply bg-blush-300 text-white;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-rose-100;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply rounded-full bg-blush-400;
+}
